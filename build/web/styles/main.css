@@ -1,0 +1,145 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 20 Nov 2025, 13:47:07
+    Author     : Admin
+*/
+
+/*
+ * Murach's Java Servlets and JSP
+ * Main CSS file
+ */
+
+/* Quy tắc chung cho toàn bộ trang */
+body {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    font-size: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh; 
+    background-image: url(../images/background.jpg);
+    background-size: center;
+    color: black;
+}
+.container{ 
+    background-color: aliceblue;
+    padding: 20px;
+    margin: 50px;
+    width: 600px;
+    height: 400px;
+    align-content: center;
+    justify-content: center;
+    border-radius: 8px ;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header {
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    border: 1px blueviolet;
+    padding:10px;
+}
+
+/* Định dạng tiêu đề */
+h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 180%;
+    color: navy;
+    margin-bottom: 0.5em;
+}
+
+a{
+    display: flow;
+    border: 1px solid;
+    border-radius: 10%;
+    padding: 10px;
+    margin: 10px;
+}
+
+h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 150%;
+    color: navy;
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+}
+
+p {
+    margin-bottom: 0.5em;
+    margin-top: 0.5em;
+}
+
+label {
+    /* Đảm bảo label và input nằm trên một dòng */
+    display: inline-block; 
+    width: 10em; /* Đặt độ rộng cho nhãn */
+    margin-bottom: 0.5em;
+    text-align: right; /* Căn lề phải cho nhãn */
+    padding-right: 10px; 
+    font-weight: bold; 
+    color: #333;
+}
+
+input[type="text"], 
+input[type="email"] { /* Thêm input[type="date"] */
+    width: 18em; 
+    padding: 7px;
+    margin-left: 0; 
+    margin-bottom: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* 5. NÚT SUBMIT */
+.btn-submit {
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 30px; /* Khoảng cách với phần tử trên */
+    margin-left: 120px; /* Căn thẳng hàng với các input */
+    transition: background-color 0.3s;
+}
+
+
+/*Download Page*/
+
+.download-table{
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 90%; /* Chiếm 90% chiều rộng */
+    margin-bottom: 1em;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: lightgray;
+}
+
+
+
+.list-link{
+    
+}
+
